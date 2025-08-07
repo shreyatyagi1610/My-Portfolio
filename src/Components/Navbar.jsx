@@ -1,5 +1,5 @@
 import React from 'react'
-import logo from "../assets/KevinRushLogo.png"
+import logo from "../assets/ShreyaTyagiLogo.png"
 
 function Navbar() {
   return (
